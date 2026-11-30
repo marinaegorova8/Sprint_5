@@ -1,0 +1,31 @@
+from selenium.webdriver.common.by import By
+
+LOGIN_REGISTER_BUTTON = (By.XPATH, "//button[text()='Вход и регистрация']")
+POST_AD_BUTTON = (By.XPATH, "//button[text()='Разместить объявление']")
+AVATAR_BUTTON = (By.XPATH, "//button[@class='circleSmall']")
+USER_NAME = (By.XPATH, "//h3[@class='profileText name']")
+LOGOUT_BUTTON = (By.XPATH, "//button[text()='Выйти']")
+
+MODAL_FORM = (By.XPATH, "//form[contains(@class, 'popUp_shell')]")
+AUTH_REQUIRED_TITLE = (By.XPATH, "//h1[text()='Чтобы разместить объявление, авторизуйтесь']")
+EMAIL_INPUT = (By.XPATH, "//input[@name='email']")
+PASSWORD_INPUT = (By.XPATH, "//input[@name='password']")
+SUBMIT_PASSWORD_INPUT = (By.XPATH, "//input[@name='submitPassword']")
+LOGIN_BUTTON = (By.XPATH, "//button[@type='submit' and text()='Войти']")
+NO_ACCOUNT_BUTTON = (By.XPATH, "//button[text()='Нет аккаунта']")
+CREATE_ACCOUNT_BUTTON = (By.XPATH, "//button[@type='submit' and text()='Создать аккаунт']")
+ERROR_MESSAGE = (By.XPATH, "//span[contains(@class, 'input_span') and text()='Ошибка']")
+ERROR_INPUT_WRAPPERS = (By.XPATH, "//div[contains(@class, 'input_inputError')]")
+
+AD_TITLE_INPUT = (By.XPATH, "//input[@name='name']")
+CATEGORY_DROPDOWN_BUTTON = (By.XPATH, "//input[@name='category']/following-sibling::button")
+CATEGORY_TECH_OPTION = (By.XPATH, "//button[.//span[text()='Технологии']]")
+CONDITION_NEW_RADIO = (By.XPATH, "//div[contains(@class, 'radioUnput_shell')][.//label[text()='Новый']]")
+CITY_DROPDOWN_BUTTON = (By.XPATH, "//input[@name='city']/following-sibling::button")
+CITY_NOVOSIBIRSK_OPTION = (By.XPATH, "//button[.//span[text()='Новосибирск']]")
+AD_DESCRIPTION_TEXTAREA = (By.XPATH, "//textarea[@name='description']")
+AD_PRICE_INPUT = (By.XPATH, "//input[@name='price']")
+PUBLISH_AD_BUTTON = (By.XPATH, "//button[@type='submit' and text()='Опубликовать']")
+
+PROFILE_AD_CARDS = (By.XPATH, "//div[@class='card']")
+PROFILE_AD_TITLE = (By.XPATH, "//div[@class='card']//div[@class='about']/h2")
